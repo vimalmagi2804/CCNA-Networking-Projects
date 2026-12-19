@@ -9,6 +9,10 @@ Translation (NAT) techniques using Cisco Packet Tracer.
 The project includes Static NAT, Dynamic NAT,
 PAT (NAT Overload), and Port Forwarding in a
 single network topology.
+## 🌐 Network Topology
+
+
+![NAT Network Topology](NAT-Topology.png)
 
 ## 🎯 Project Objectives
 
